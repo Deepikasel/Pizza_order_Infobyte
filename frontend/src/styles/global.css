@@ -1,0 +1,35 @@
+.page {
+  padding: 30px;
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 20px;
+}
+
+.pizza-card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.pizza-card button {
+  margin-top: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
+
+.order-card, .inventory-card {
+  background: white;
+  color: black;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+}

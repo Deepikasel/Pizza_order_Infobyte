@@ -1,0 +1,92 @@
+/* PAGE */
+.orders-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fff3e0, #e8f5e9);
+}
+
+/* CANVAS */
+.orders-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* CONTENT */
+.orders-container {
+  position: relative;
+  z-index: 5;
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.orders-container h2 {
+  text-align: center;
+  font-size: 2.3rem;
+  color: #2e7d32;
+  margin-bottom: 30px;
+}
+
+/* EMPTY TEXT */
+.empty-text {
+  text-align: center;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+/* ORDER CARD */
+.order-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-6px);
+}
+
+.order-card p {
+  margin: 6px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* STATUS */
+.status {
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .orders-container h2 {
+    font-size: 1.8rem;
+  }
+
+  .order-card {
+    padding: 18px;
+  }
+}

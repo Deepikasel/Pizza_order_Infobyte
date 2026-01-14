@@ -1,0 +1,109 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== LEFT IMAGE SECTION ===== */
+.login-image {
+  flex: 1;
+  background-image: url("https://img.freepik.com/free-photo/view-cartoon-chef-with-delicious-3d-pizza_23-2151017557.jpg");
+  background-size: cover;
+  background-position: center top;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+.overlay h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.overlay p {
+  font-size: 18px;
+  max-width: 400px;
+}
+
+/* ===== RIGHT FORM SECTION ===== */
+.login-form-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+}
+
+.login-form {
+  background: white;
+  padding: 45px;
+  width: 380px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.login-form h2 {
+  text-align: center;
+  color: #d62828;
+  margin-bottom: 25px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #d62828, #f77f00);
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.login-form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.link-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link-text a {
+  color: #d62828;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .login-image {
+    display: none;
+  }
+
+  .login-form-container {
+    flex: 1;
+  }
+}

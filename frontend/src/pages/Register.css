@@ -1,0 +1,92 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,pink);
+  padding: 20px;
+}
+
+/* THE CARD */
+.register-card {
+  display: flex;
+  max-width: 900px;
+  width: 100%;
+  background-color: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* FORM SIDE */
+.register-form-container {
+  flex: 1;
+  padding: 50px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f7f7f7;
+}
+
+.register-form {
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.register-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.register-form input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.3);
+}
+
+.register-form button {
+  padding: 12px;
+  background-color:palevioletred;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.register-form button:hover {
+  background-color: #3730a3;
+}
+
+.link-text {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* IMAGE SIDE */
+.register-image {
+  flex: 1;
+  background: url("../assets/register.jpg") no-repeat center center/cover;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .register-card {
+    flex-direction: column;
+    border-radius: 15px;
+  }
+
+  .register-image {
+    height: 250px;
+  }
+
+  .register-form-container {
+    padding: 40px 20px;
+  }
+}

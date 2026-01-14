@@ -1,0 +1,93 @@
+/* PAGE */
+.admin-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e8f5e9, #eceff1);
+}
+
+/* CANVAS */
+.admin-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* CONTENT */
+.admin-container {
+  position: relative;
+  z-index: 5;
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.admin-container h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1b5e20;
+  margin-bottom: 40px;
+}
+
+.admin-container h3 {
+  font-size: 1.8rem;
+  color: #2e7d32;
+  margin: 30px 0 20px;
+}
+
+/* ADMIN CARDS */
+.admin-card,
+.inventory-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  padding: 20px 25px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.admin-card:hover,
+.inventory-card:hover {
+  transform: translateY(-6px);
+}
+
+.admin-card p,
+.inventory-card p {
+  margin: 6px 0;
+  color: #333;
+}
+
+/* DROPDOWN */
+.admin-card select {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #c8e6c9;
+  background: #f1f8e9;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.admin-card select:focus {
+  outline: none;
+  border-color: #66bb6a;
+  box-shadow: 0 0 8px rgba(102, 187, 106, 0.6);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .admin-container h2 {
+    font-size: 2rem;
+  }
+
+  .admin-container h3 {
+    font-size: 1.5rem;
+  }
+
+  .admin-card,
+  .inventory-card {
+    padding: 18px;
+  }
+}

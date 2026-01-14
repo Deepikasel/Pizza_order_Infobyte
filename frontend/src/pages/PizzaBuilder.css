@@ -1,0 +1,109 @@
+/* PAGE */
+.pizza-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  background: linear-gradient(135deg, #fff8e1, #ffe0b2);
+}
+
+/* CANVAS */
+.pizza-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* click through */
+}
+
+/* CARD */
+.pizza-card {
+  background-color: rgba(255, 253, 249, 0.95); /* semi-transparent */
+  border-radius: 25px;
+  padding: 40px 30px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  z-index: 10; /* above canvas */
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.pizza-card:hover {
+  transform: translateY(-5px);
+}
+
+/* FORM STYLING */
+.select-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 5px;
+}
+
+.select-group label {
+  font-weight: 500;
+  color: #3a6b35;
+}
+
+.select-group select {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #c1d9b7;
+  background-color: #f7fff0;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.select-group select:focus {
+  border-color: #8fc07c;
+  box-shadow: 0 0 8px rgba(143, 192, 124, 0.5);
+  outline: none;
+}
+
+/* BUTTON */
+.proceed-btn {
+  padding: 14px;
+  border: none;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #fff;
+  background: linear-gradient(to right, #8fc07c, #3a6b35);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.proceed-btn:hover {
+  background: linear-gradient(to right, #3a6b35, #8fc07c);
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .pizza-card {
+    padding: 30px 20px;
+  }
+
+  .pizza-card h2 {
+    font-size: 1.6rem;
+  }
+
+  .select-group select {
+    font-size: 0.95rem;
+  }
+
+  .proceed-btn {
+    font-size: 1rem;
+  }
+}
